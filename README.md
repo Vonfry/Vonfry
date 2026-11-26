@@ -8,4 +8,4 @@ or
 Telegram users can contact by [precure_matrix_bridge](https://t.me/precure_matrix_bridge)
 
 You can also check my blog,
-[vonfry.name](https://vonfry.name) and [aboutme](https://vonfry.name/about) (listing gpg keys).
+[vonfry.name](https://vonfry.name) (listing gpg keys).
